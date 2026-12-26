@@ -1,0 +1,25 @@
+name: local_cricket_studio
+description: Production Flutter app for Local Cricket Live streaming, 3-camera switching, TV score overlays, and instant scoring.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  camera: ^0.11.0+2
+  qr_flutter: ^4.1.0
+  share_plus: ^10.1.2
+  path_provider: ^2.1.4
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
